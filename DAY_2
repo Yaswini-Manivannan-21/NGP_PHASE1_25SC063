@@ -81,3 +81,22 @@ OUTPUT:
 Equal
 4
 Not Equal
+
+7.GREATEST OF TWO NUMBERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+        int b = obj.nextInt();
+        if(a>=b){
+            System.out.println(a+" is greater");
+        }else{
+            System.out.println(b+" is greater");
+        }
+    }   
+}
+OUTPUT:
+5
+9
+9 is greater
