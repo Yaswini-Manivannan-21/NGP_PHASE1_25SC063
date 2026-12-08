@@ -203,3 +203,24 @@ Leap Year
 Not a Leap Year
 
 12.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+        int bill;
+        if(a>0 && a<=100){
+            bill=a*10;
+            System.out.print(bill);
+        }else if(a>100 && a<=200){
+            bill=1000+((a-100)*15);
+            System.out.print(bill);
+        }else if(a>200 && a<=300){
+            bill=2500+((a-200)*20);
+            System.out.print(bill);
+        }else{
+            bill=4500+((a-300)*25);
+            System.out.print(bill);
+        }
+    }   
+}
