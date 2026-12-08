@@ -119,3 +119,87 @@ class Main{
 OUTPUT:
 -9
 Negative
+
+9.DIVISIBLE BY 3 OR NOT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+        int r = a%3;
+        
+        if(r==0){
+            System.out.println("DIVISIBLE BY 3");
+        }else{
+            System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+r);
+        }
+    }   
+}
+OUTPUT:
+3
+DIVISIBLE BY 3
+11
+NOT DIVISIBLE BY 3 AND REMAINDER IS 2
+
+10.DIVISIBLE BY 3 PRINTS HI,DIVISIBLE BY 5 PRINTS HELLO
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+    
+        if(a%3 ==0 && a%5==0){
+            System.out.println("HiHello");
+        }else if (a%3 == 0){
+            System.out.println("Hi");
+        }else if(a%5==0){
+            System.out.println("Hello");
+        }else{
+            System.out.print("Invalid Input");
+        }
+    }   
+}
+// ALTERNATE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+    
+        if(a%3 ==0 ){
+            System.out.print("Hi");
+        } 
+        if(a%5==0){
+            System.out.print("Hello");
+        }
+    }   
+}
+OUTPUT:
+15
+HiHello
+3
+Hi
+5
+Hello
+
+11.LEAP YEAR OR NOT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+    
+        if(a%400==0 || (a%4==0 && a%100!=0)){
+            System.out.print("Leap Year");
+        }else{
+            System.out.print("Not a Leap Year");
+        }
+    }   
+}
+OUTPUT:
+2008
+Leap Year
+1900
+Not a Leap Year
+
+12.
