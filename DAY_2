@@ -89,7 +89,7 @@ class Main{
         Scanner obj=new Scanner(System.in);
         int a = obj.nextInt();
         int b = obj.nextInt();
-        if(a>=b){
+        if(a>b){
             System.out.println(a+" is greater");
         }else{
             System.out.println(b+" is greater");
