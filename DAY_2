@@ -100,3 +100,22 @@ OUTPUT:
 5
 9
 9 is greater
+
+8.FIND POSITIVE AND NEGATIVE NUMBER 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a>0){
+            System.out.println("Positive");
+        }else if(a==0){
+            System.out.println("Zero");
+        }else{
+            System.out.println("Negative");
+        }
+    }   
+}
+OUTPUT:
+-5
+Negative
