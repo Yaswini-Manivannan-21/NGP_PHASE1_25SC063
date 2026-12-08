@@ -5,6 +5,9 @@ class Main{
         System.out.println("NGP \"CS\" BATCH");
     }
 }
+OUTPUT:
+YASWINI M
+NGP "CS" BATCH
 
 2.UNIT DIGIT
 import java.util.*;
@@ -16,6 +19,9 @@ class Main
 		System.out.println(a%10);
 	}
 }
+OUTPUT:
+2312
+2
 
 3.GET FLOAT INPUT FROM USER AND PRINT IT
 import java.util.*;
@@ -27,5 +33,19 @@ class Main
 		System.out.println(a);
 	}
 }
+OUTPUT:
+24.32
+24.32
 
-4.
+4.FORMAT SPECIFIER 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        float a = obj.nextFloat();
+        System.out.printf("%.2f" ,a);
+    }   
+}
+OUTPUT:
+2.347
+2.35
