@@ -62,3 +62,22 @@ class Main{
 OUTPUT:
 c
 c
+
+6.CHECK GIVEN NUMBER EQUALS TO ZERO
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int a = obj.nextInt();
+        if(a==0){
+            System.out.println("Equal");
+        }else{
+            System.out.println("Not Equal");
+        }
+    }   
+}
+OUTPUT:
+0
+Equal
+4
+Not Equal
