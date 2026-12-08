@@ -49,3 +49,16 @@ class Main{
 OUTPUT:
 2.347
 2.35
+
+5.GET CHAR INPUT FROM USER AND PRINT IT 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        char a = obj.next().charAt(0);
+        System.out.println(a);
+    }   
+}
+OUTPUT:
+c
+c
