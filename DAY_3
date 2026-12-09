@@ -211,7 +211,27 @@ OUTPUT:
 120
 3
 
-9.REVERSE THE NUMBERS
+9.SUM OF THE DIGITS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n= sc.nextInt();
+        int d,sum=0;
+        while(n!=0){
+            d=n%10;
+            sum=sum+d;
+            n=n/10;
+        }
+        System.out.println(sum);
+        
+    }
+}
+OUTPUT:
+123
+6
+
+10.REVERSE THE NUMBERS
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -231,22 +251,27 @@ OUTPUT:
 123
 321
 
-10.SUM OF THE DIGITS
+11.OCCURENCE OF SPECIFIC NUMBER 
 import java.util.*;
 class Main{
     public static void main (String[] args) {
         Scanner sc=new Scanner(System.in);
         int n= sc.nextInt();
-        int d,sum=0;
+        int s= sc.nextInt();
+        int d,count=0;
         while(n!=0){
             d=n%10;
-            sum=sum+d;
+            if(d==s){
+                count++;
+            }
             n=n/10;
         }
-        System.out.println(sum);
+        System.out.println(count);
         
     }
 }
 OUTPUT:
-123
-6
+54468
+4
+2
+
