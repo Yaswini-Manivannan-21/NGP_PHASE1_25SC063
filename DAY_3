@@ -11,7 +11,7 @@ class Main{
         }else{
             System.out.println("INVALID");
         }
-    }
+    } 
 }
 OUTPUT:
 13
