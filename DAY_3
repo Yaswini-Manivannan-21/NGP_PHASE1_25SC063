@@ -151,7 +151,7 @@ class Main{
         }
         System.out.println(f);
     }
-}
+} 
 OUTPUT:
 5
 120
