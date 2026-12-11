@@ -316,3 +316,32 @@ OUTPUT:
 10 20 30 40 50
 40
 Found
+__________________________________________________________________________________________________________________________________
+10.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        int s=0;
+        int e=1;
+        while(e<n){
+                int temp=arr[s];
+                arr[s]=arr[e];
+                arr[e]=temp;
+                s=s+2;
+                e=e+2;
+            }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+ " ");
+    }
+}
+OUTPUT:
+5
+10 20 30 40 50
+20 10 40 30 50 
+_____________________________________________________________________________________________________________________________________
