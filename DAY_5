@@ -11,7 +11,7 @@ class Main{
             for(c=0;c<n;c++){
                 if(r==0||r==n-1||c==0||c==n-1)
                 System.out.print("*");
-                else
+                else 
                 System.out.print(" ");
             }
         }
