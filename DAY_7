@@ -239,3 +239,58 @@ OUTPUT:
 MADAM
 PALINDROME
 ______________________________________________________________________________________________
+11. APPENDING IN STRINGS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        String s2=sc.nextLine();
+        StringBuilder sb=new StringBuilder(s1);
+        sb.append(s2);
+        System.out.print(sb);
+        
+    }
+}
+OUTPUT:
+YAS
+WINI
+YASWINI
+___________________________________________________________________________________________
+12. DELETING IN STRINGS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int st=sc.nextInt();
+        int e=sc.nextInt();
+        StringBuilder sb=new StringBuilder(s);
+        sb.delete(st,e);
+        System.out.print(sb);
+        
+    }
+}
+OUTPUT:
+yaswini
+2
+4
+yaini
+------------------------------
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int i=sc.nextInt();
+        StringBuilder sb=new StringBuilder(s);
+        sb.deleteCharAt(i);
+        System.out.print(sb);
+        
+    }
+}
+OUTPUT:
+YASWINI
+2
+YAWINI
+________________________________________________________________________________________
