@@ -1,0 +1,241 @@
+1. STRING INPUT AND OUTPUT - SINGLE WORD
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.next();
+        System.out.print(s);
+    }
+}
+OUTPUT:
+hello
+hello
+________________________________________________________________________________________
+2. STRING INPUT AND OUTPUT - MULTIPLE LINES
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        System.out.print(s);
+    }
+}
+OUTPUT:
+hi yash
+hi yash
+________________________________________________________________________________________
+3. NO OF CHARACTERS IN A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int c=0;
+        for(char ch:s.toCharArray())
+        c++;
+        System.out.print(c);
+    }
+}
+OUTPUT:
+YASWINI 
+7
+________________________________________________________________________________________
+4. NO OF WORDS IN A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine().trim();
+        int c=0;
+        for(char ch:s.toCharArray()){
+        if(ch==' ')
+        c++;
+        }
+        System.out.print(c+1);
+    }
+}
+OUTPUT:
+ hi hlo 
+2
+________________________________________________________________________________________
+5. NO OF VOWELS IN A STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine().trim();
+        int c=0;
+        for(char ch:s.toCharArray()){
+        if(ch=='A' || ch=='E' || ch=='I' || ch=='O' ||
+        ch=='U' || ch=='a' || ch=='e' || ch=='i' || ch=='o'  || ch=='u')
+        c++;
+        }
+        System.out.print(c);
+    }
+}
+OUTPUT:
+YASWINI
+3
+---------------------
+ALTERNATE:
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine().toUpperCase();
+        int c=0;
+        for(char ch:s.toCharArray()){
+        if(ch=='A' || ch=='E' || ch=='I' || ch=='O' ||
+        ch=='U')
+        c++;
+        }
+        System.out.print(c);
+    }
+}
+__________________________________________________________________________________________
+6.UPPERCASE TO LOWERCASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+        ch=(char)(ch+32);
+        System.out.print(ch);
+        }
+    }
+}
+OUTPUT:
+YASWINI
+yaswini
+------------------------------
+LOWERCASE TO UPPERCASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+        ch=(char)(ch-32);
+        System.out.print(ch);
+        }
+    }
+}
+OUTPUT:
+yaswini
+YASWINI
+-------------------------------
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+            if(ch>=65 && ch<=90){
+                System.out.print((char)(ch+32));
+            }else if(ch>=97 && ch<=122){
+                System.out.print((char)(ch-32));
+            }else{
+                System.out.print(ch);
+            }
+        }
+    }
+}
+OUTPUT:
+Yaswini
+yASWINI
+---------------------------------
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray()){
+            if(ch>='A' && ch<='Z'){
+                System.out.print((char)(ch+32));
+            }else if(ch>='a' && ch<='z'){
+                System.out.print((char)(ch-32));
+            }else{
+                System.out.print(ch);
+            }
+        }
+    }
+}
+OUTPUT:
+Yaswini
+yASWINI
+_________________________________________________________________________________________________
+7. REVERSE THE STRING 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String rev="";
+        for(char ch:s.toCharArray()){
+            rev=ch+rev;
+        }
+        System.out.println(rev);        
+    }
+}
+OUTPUT:
+yaswini
+iniwsay 
+_____________________________________________________________________________________________
+8. PRINT UNIQUE ELEMENTS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+            arr[ch]++;
+        for(int i=0;i<256;i++){
+            if(arr[i]==1)
+            System.out.print((char)(i));      
+        }
+    }
+}
+OUTPUT:
+YASWINI
+ANSWY
+_____________________________________________________________________________________________
+9. PRINT DUPLICATE ELEMENTS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+            arr[ch]++;
+        for(int i=0;i<256;i++){
+            if(arr[i]>0)
+            System.out.print((char)(i)+""+arr[i]);      
+        }
+    }
+}
+aaaabbbbbcccc
+a4b5c4
+______________________________________________________________________________________________
+10. PALINDROME
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String rev="";
+        for(char ch:s.toCharArray())
+            rev=ch+rev;
+        if(s.equals(rev)){
+            System.out.print("PALINDROME");
+        }else{
+            System.out.print("NOT PALINDROME");
+        }
+    }
+}
+OUTPUT:
+MADAM
+PALINDROME
+______________________________________________________________________________________________
