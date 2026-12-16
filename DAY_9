@@ -146,3 +146,57 @@ class Main{
         m.display();
     }
 }
+___________________________________________________________________________
+8. METHOD WITH NO ARGUMENTS AND NO RETURN TYPE
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int x=0;
+        for(int i=0;i<n;i++){
+            if(i*i==n){
+                x++;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+            System.out.print("Not Perfect Square");
+        
+    }
+    public static void main (String[] args) {
+        Main m=new Main();
+        m.ps();
+    }
+}
+OUTPUT:
+8
+Not Perfect Square
+_________________________________________________________________________
+9. 
+import java.util.*;
+class Main{
+    void ps(int n){
+        int x=0;
+        for(int i=0;i<n;i++){
+            if(i*i*i==n){
+                x++;
+                System.out.print("Perfect Cube");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not Perfect Cube");
+        
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main m=new Main();
+        m.ps(n);
+    }
+}
+OUTPUT:
+27
+Perfect Cube 
+________________________________________________________________
