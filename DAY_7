@@ -8,7 +8,7 @@ class Main{
     }
 }
 OUTPUT:
-hello
+hello 
 hello
 ________________________________________________________________________________________
 2. STRING INPUT AND OUTPUT - MULTIPLE LINES
