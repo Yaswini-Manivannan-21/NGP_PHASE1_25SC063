@@ -130,4 +130,19 @@ OUTPUT:
 1000 5 4
 200.0
 ________________________________________________________________________________
-7. 
+7. FIND SQUARE AND CUBE
+class Main{
+    int no;
+    Main(int n){
+        this.no=n;
+    }
+    void display(){
+        System.out.println("Square:"+(no*no)+"Cube"+(no*no*no));
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        Main m=new Main(n);
+        m.display();
+    }
+}
