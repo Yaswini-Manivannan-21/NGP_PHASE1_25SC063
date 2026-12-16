@@ -154,7 +154,7 @@ class Main{
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
         int x=0;
-        for(int i=0;i<n;i++){
+        for(int i=0;i<n/2;i++){
             if(i*i==n){
                 x++;
                 System.out.print("Perfect Square");
@@ -178,7 +178,7 @@ import java.util.*;
 class Main{
     void ps(int n){
         int x=0;
-        for(int i=0;i<n;i++){
+        for(int i=0;i<n/2;i++){
             if(i*i*i==n){
                 x++;
                 System.out.print("Perfect Cube");
