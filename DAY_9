@@ -1,1 +1,105 @@
+1.CONSTRUCTOR 
+class Main{
+    Main(){
+        System.out.println("hi");
+    }
+    public static void main (String[] args) {
+        Main m=new Main();
+        System.out.println("hello");
+    }
+}
+OUTPUT:
+hi
+hello
+_________________________________________________________________
+2. DEFAULT CONSTRUCTOR
+class Main{
+    int a;
+    String b;
+    Main(){
+        System.out.println(a+" "+b);//print default values if int and string
+    }
+    public static void main (String[] args) {
+        Main m=new Main();
+    }
+}
+OUTPUT:
+0 null
+_________________________________________________________________
+3. USING this METHOD
+import java.util.*;
+class Main{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+        System.out.println(rollno+""+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main m=new Main(r,n);
+    }
+}
+OUTPUT:
+63 yash
+63 yash
+________________________________________________________________
+4. COPY CONSTRUCTOR
+import java.util.*;
+class Main{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+    }
+    Main(Main m){
+        m.rollno=21;
+        m.name="yaswini";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        Main m=new Main(r,n);
+        Main s=new Main(m);
+        m.display();
+    }
+}
+OUTPUT:
+63 yash
+21 yaswini
+______________________________________________________________________
+5. Calculate Area of Rectangle
+Question: Initialize length and breadth using a constructor and calculate the area.
+-----------
+import java.util.*;
+class Main{
+    int length;
+    int breadth;
+    Main(int l,int b){
+        this.length=l;
+        this.breadth=b;
+    }
+    void display(){
+        System.out.println(length*breadth);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int l=sc.nextInt();
+        int b=sc.nextInt();
+        Main m=new Main(l,b);
+        m.display();
+    }
+}
+OUTPUT:
+5 6
+30
+___________________________________________________________________________
 
