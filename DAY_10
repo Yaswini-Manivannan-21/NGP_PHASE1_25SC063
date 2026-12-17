@@ -308,4 +308,39 @@ Balance after deposit7000.0
 Withdraw successful
 Balance after withdraw 5500.0
 ____________________________________________________________________________________
-
+9. SUPER() KEYWORD
+class A{
+    int a=10;
+    A(){
+        System.out.println("SUPER CLASS CONSTRUCTOR");
+    }
+    void display(){
+        System.out.println("SUPER CLASS");
+    }
+}
+class B extends A{
+    int a=15;
+    B(){
+        super();
+        System.out.println("SUB CLASS CONSTRUCTOR");
+    }
+    void display(){
+        super.display();
+        System.out.println("sub class display method");
+        System.out.println("superclass variable: "+super.a);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        B obj=new B();
+        obj.display();
+    }
+}
+OUTPUT:
+SUPER CLASS CONSTRUCTOR
+SUB CLASS CONSTRUCTOR
+SUPER CLASS
+sub class display method
+superclass variable: 10
+_________________________________________________________________________
+10. 
