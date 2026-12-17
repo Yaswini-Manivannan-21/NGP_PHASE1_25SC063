@@ -249,33 +249,63 @@ The class should contain the following:
 - If the withdrawal amount is greater than 0 and less than or equal to the balance, deduct it from the balance.
 - Otherwise, display an insufficient balance or invalid amount message.
 
-class BankAccount{
+class BankAccount
+{
     private String accountHolder;
-    private Double balance;
-    BankAccount(String name,double balance){
+    private double balance;
+    BankAccount(String name,double balance)
+    {
         this.accountHolder=name;
-        if(balance>=0){
-            this.balance=balance;
-        }
-        public String getaccountHolder(){
-            return accountHolder;
-        }
-        public double getBalance(){
-            return balance;
-        }
-        public void withdraw(double amount){
-            if(amount>0 && amount <=balance){
-                balance  =balance -amount;
-                System.out.print("Withdraw Successful");
-            }else{
-                System.out.print("Insufficient balance or Invalid amount");
-                
-            }
-        }
+        if(balance>=0)
+        this.balance=balance;
     }
-    class Main{
-        public static void main (String[] args) {
-            
+    public String getAccountHolder()
+    {
+        return accountHolder;
+    }
+    public double getBalance()
+    {
+        return balance;
+    }
+    public void deposit (double amount)
+    {
+        if(amount>0)
+        {
+            balance=balance+amount;
+            System.out.println("Amount deposited");
         }
+        else 
+        System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount )
+    {
+        if(amount>0 && amount <=balance)
+        {
+            balance =balance -amount;
+            System.out.println("Withdraw successful");
+        }
+        else 
+        System.out.print("insufficient balance or Invalid amount");
     }
 }
+class Main 
+{
+    public static void main (String[] args) {
+        BankAccount obj=new BankAccount("xyz",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println(obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance after deposit"+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance after withdraw "+obj.getBalance());
+    }
+}
+OUTPUT:
+xyz
+5000.0
+Amount deposited
+Balance after deposit7000.0
+Withdraw successful
+Balance after withdraw 5500.0
+____________________________________________________________________________________
+
