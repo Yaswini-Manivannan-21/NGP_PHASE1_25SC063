@@ -333,5 +333,136 @@ Main.java:1: error: Vehicles is not abstract and does not override abstract meth
 class Vehicles{
 ^
 1 error
+---------------------------------
+abstract class Vehicles{
+    abstract void start();
+}
+class Car extends Vehicles{
+    void start()
+    {
+        System.out.println("car starts by using key");
+       
+    }
+}
+class Bike extends Vehicles{
+    void start()
+    {
+        System.out.println("Bike starts by using selfstart");
+       
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        // Vehicles obj3=new Vehicles();
+        // obj3.start();
+    }
+}
+OUTPUT:
+car starts by using key
+Bike starts by using selfstart
 _______________________________________________________________________
-8. 
+8. abstract class Vehicles{
+    abstract void start();
+}
+class Car extends Vehicles{
+    void start()
+    {
+        System.out.println("car starts by using key");
+       
+    }
+}
+class Bike extends Vehicles{
+    void start()
+    {
+        System.out.println("Bike starts by using selfstart");
+       
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        Vehicles obj3=new Vehicles();
+        obj3.start();
+    }
+}
+OUTPUT:
+Main.java:24: error: Vehicles is abstract; cannot be instantiated
+        Vehicles obj3=new Vehicles();
+                      ^
+1 error
+_______________________________________________________________________________
+9. INTERFACE 
+interface Camera{
+    void photo();
+}
+interface Music{
+    void play();
+}
+class Vivo implements Camera,Music{
+    public void photo(){
+        System.out.println("clarity is good");
+    }
+    public void play(){
+        System.out.println("sound is clear without noise");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Vivo v=new Vivo();
+        v.photo();
+        v.play();
+    }
+}
+OUTPUT:
+clarity is good
+sound is clear without noise
+_________________________________________________________________________
+10. 
+An online shopping application supports different payment methods such as Google Pay and Credit Card.
+
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+--------------------
+import java.util.*;
+interface Payment{
+    abstract void pay(double amount);
+}
+
+class gpay implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment by gpay");
+        System.out.println("Payment amount: "+amount);
+    }
+}
+class creditcard implements Payment{
+    public void pay(double amount){
+        System.out.println("Payment by creditcard");
+        System.out.println("Payment amount: "+amount);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        if(n==1)
+        double amount=sc.nextDouble();
+        gpay g=new gpay(amount);
+        g.pay();
+        creditcard c=new creditcard(amount);
+        c.pay();
+    }
+}
