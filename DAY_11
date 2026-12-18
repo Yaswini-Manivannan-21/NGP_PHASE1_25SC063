@@ -300,4 +300,38 @@ Circle Area: 78.5
 Rectangle Area: 32.0
 Triangle Area: 63.0
 ______________________________________________________________________
-7. 
+7. ABSTRACTION
+class Vehicles{
+    abstract void start();
+}
+class Car extends Vehicles{
+    void start()
+    {
+        System.out.println("car starts by using key");
+       
+    }
+}
+class Bike extends Vehicles{
+    void start()
+    {
+        System.out.println("Bike starts by using selfstart");
+       
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        // Vehicles obj3=new Vehicles();
+        // obj3.start();
+    }
+}
+OUTPUT:
+Main.java:1: error: Vehicles is not abstract and does not override abstract method start() in Vehicles
+class Vehicles{
+^
+1 error
+_______________________________________________________________________
+8. 
