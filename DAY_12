@@ -549,6 +549,41 @@ class Main
 		System.out.println(st.isEmpty());
 	}
 }
+ALTERNATE:
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Stack st=new Stack();
+		Scanner sc=new Scanner(System.in);
+		int n=sc.nextInt();
+		for(int i=0;i<n;i++){
+		    st.push(sc.nextInt());
+		}
+		System.out.println(st);
+		st.pop();
+		System.out.println(st);
+		System.out.println(st.peek());
+		System.out.println(st.empty());
+		System.out.println(st.search(10));
+		st.add(30);
+		st.add(40);
+		System.out.println(st);
+		System.out.println(st.get(2));
+		st.set(1,5);
+		System.out.println(st);
+		System.out.println(st.contains(4));
+		st.remove(2);
+		System.out.println(st);
+		st.remove(Integer.valueOf(5));
+		System.out.println(st);
+		System.out.println(st.firstElement());
+		System.out.println(st.size());
+		st.clear();
+		System.out.println(st.isEmpty());
+	}
+}
+-------------------------------
 OUTPUT:
 [10, 20, 30]
 [10, 20]
