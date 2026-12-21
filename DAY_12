@@ -599,3 +599,75 @@ false
 10
 2
 true
+____________________________________________________________
+VECTOR COLLECTION FRAME WORK
+
+import java.util.*;
+class Main{
+public static void main(String[] args){
+Vector<Integer> v=new Vector<>();
+Scanner sc=new Scanner(System.in);
+int n=sc.nextInt();
+for(int i=0;i<n;i++){
+v.add(sc.nextInt());
+}
+System.out.println(v);
+v.add(30);
+v.add(40);
+System.out.println(v);
+v.add(1,50);
+System.out.println(v);
+System.out.println(v.get(2));
+v.set(1,5);
+System.out.println(v);
+System.out.println(v.firstElement());
+System.out.println(v.lastElement());
+v.remove(2);
+System.out.println(v);
+v.remove(Integer.valueOf(30));
+System.out.println(v);
+System.out.println(v.contains(40));
+System.out.println(v.indexOf(40));
+System.out.println(v.lastIndexOf(40));
+System.out.println(v.size());
+System.out.println(v.capacity());
+System.out.println(v.isEmpty());
+v.addAll(Arrays.asList(60,70));
+System.out.println(v);
+v.removeAll(Arrays.asList(60,70));
+System.out.println(v);
+System.out.println(v.elementAt(0));
+Object[] arr=v.toArray();
+System.out.println(Arrays.toString(arr));
+System.out.println(v.clone());
+v.clear();
+System.out.println(v);
+System.out.println(v.isEmpty());
+}
+}
+OUTPUT:
+5
+10 20 30 40 50
+[10, 20, 30, 40, 50]
+[10, 20, 30, 40, 50, 30, 40]
+[10, 50, 20, 30, 40, 50, 30, 40]
+20
+[10, 5, 20, 30, 40, 50, 30, 40]
+10
+40
+[10, 5, 30, 40, 50, 30, 40]
+[10, 5, 40, 50, 30, 40]
+true
+2
+5
+6
+10
+false
+[10, 5, 40, 50, 30, 40, 60, 70]
+[10, 5, 40, 50, 30, 40]
+10
+[10, 5, 40, 50, 30, 40]
+[10, 5, 40, 50, 30, 40]
+[]
+true
+_________________________________________________________________
