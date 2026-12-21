@@ -1,1 +1,101 @@
+1. ARRAYLIST - COLLECTION FRAMEWORK
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList sc=new ArrayList();
+        sc.add(10);
+        sc.add("hi");
+        sc.add('y');
+        sc.add(2.4);
+        System.out.print(sc);
+    }
+}
+OUTPUT:
+[10, hi, y, 2.4]
+______________________________________________________
+2. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        System.out.print(obj);
+    }
+}
+OUTPUT:
+5
+2 5 8 4 6
+[2, 5, 8, 4, 6]
+______________________________________________________
+3. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        obj.add(10);
+        obj.add(20);
+        obj.add(2.5);
+        System.out.print(obj);
+    }
+}
+OUTPUT:
+Main.java:7: error: incompatible types: double cannot be converted to Integer
+        obj.add(2.5);
+                ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+1 error
+_______________________________________________________
+4. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+    }
+}
+OUTPUT:
+3 12 36 45 
+[12, 50, 36, 45]
+45
+__________________________________________________________
+5. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            obj.add(sc.nextInt());
+        }
+        obj.add(1,50);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        obj.set(1,100);
+        System.out.println(obj);
+        obj.remove(5);
+        System.out.println(obj);
+    }
+}
+OUTPUT:
+5
+1 2 3 4 5
+[1, 50, 2, 3, 4, 5]
+3
+[1, 100, 2, 3, 4, 5]
+[1, 100, 2, 3, 4]
+__________________________________________________________________
+6. 
+
 
