@@ -584,6 +584,23 @@ true
 _______________________________________________________________
 PRIORITY QUEUE
 
+add() – Adds an element to the PriorityQueue
+offer() – Inserts an element into the PriorityQueue and returns true if successful
+peek() – Returns the highest-priority element without removing it Returns null if empty
+element() – Returns the head element without removing it Throws an exception if empty
+poll() – Removes and returns the highest-priority element Returns null if empty
+remove() – Removes and returns the highest-priority element Throws an exception if empty
+contains() – Checks whether the specified element is present
+size() – Returns the total number of elements
+isEmpty() – Checks whether the PriorityQueue is empty
+clear() – Removes all elements from the PriorityQueue
+iterator() – Returns an Iterator to traverse the elements The traversal order is not guaranteed to be sorted
+toArray() – Converts the PriorityQueue elements into an array
+addAll() – Adds all elements from another collection into the PriorityQueue
+removeAll() – Removes all elements that are also present in another collection
+retainAll() – Keeps only the common elements between two collections
+comparator() – Returns the comparator used to order elements, or null if natural ordering is used.
+
 import java.util.*;
 class Main {
 	public static void main(String[] args) {
@@ -634,4 +651,200 @@ false
 []
 true
 _________________________________________________________________
+DEQUEUE
+
+addFirst() – Adds an element at the beginning of the Deque
+addLast() – Adds an element at the end of the Deque
+offerFirst() – Inserts an element at the beginning and returns true if successful
+offerLast() – Inserts an element at the end and returns true if successful
+removeFirst() – Removes the first element. Throws an exception if empty
+removeLast() – Removes the last element. Throws an exception if empty
+pollFirst() – Removes and returns the first element. Returns null if empty
+pollLast() – Removes and returns the last element. Returns null if empty
+getFirst() – Returns the first element without removing it Throws an exception if empty
+getLast() – Returns the last element without removing it Throws an exception if empty
+peekFirst() – Returns the first element without removing it Returns null if empty
+peekLast() – Returns the last element without removing it Returns null if empty
+push() – Adds an element at the beginning of the Deque
+pop() – Removes and returns the first element
+iterator() – Returns an Iterator to traverse elements from front to rear
+descendingIterator() – Returns an Iterator to traverse elements from rear to front
+size() – Returns the total number of elements
+contains() – Checks whether the specified element is present Returns true or false
+isEmpty() – Checks whether the Deque is empty
+clear() – Removes all elements from the Deque
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Deque<Integer> d = new ArrayDeque<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 0; i < n; i++) {
+            d.add(sc.nextInt());
+        }
+        System.out.println(d);
+        d.addFirst(5);
+        d.addLast(60);
+        System.out.println(d);
+        d.offerFirst(1);
+        d.offerLast(70);
+        System.out.println(d);
+        System.out.println(d.getFirst());
+        System.out.println(d.getLast());
+        System.out.println(d.peekFirst());
+        System.out.println(d.peekLast());
+        System.out.println(d.contains(20));
+        System.out.println(d.size());
+        System.out.println(d.isEmpty());
+        System.out.println(d.removeFirst());
+        System.out.println(d.removeLast());
+        System.out.println(d.pollFirst());
+        System.out.println(d.pollLast());
+        d.push(100);
+        System.out.println(d);
+        System.out.println(d.pop());
+        Iterator<Integer> it = d.iterator();
+        while (it.hasNext()) {
+            System.out.print(it.next() + " ");
+        }
+        System.out.println();
+        Iterator<Integer> it2 = d.descendingIterator();
+        while (it2.hasNext()) {
+            System.out.print(it2.next() + " ");
+        }
+        System.out.println();
+        d.clear();
+        System.out.println(d);
+    }
+}
+O/P:
+[10, 20, 30]
+[5, 10, 20, 30, 60]
+[1, 5, 10, 20, 30, 60, 70]
+1
+70
+1
+70
+true
+7
+false
+1
+70
+5
+60
+[100, 10, 20, 30]
+100
+10 20 30
+30 20 10
+[]
+_______________________________________________________________________________
+ARRAYDEQUE
+add()          Adds element at end
+offer()        Adds element at end
+addFirst()     Adds at beginning
+addLast()      Adds at end
+offerFirst()   Offers at beginning
+offerLast()    Offers at end
+remove()       Removes first element
+poll()         Removes first; null if empty
+removeFirst()  Removes first
+removeLast()   Removes last
+pollFirst().   Removes first; null if empty
+pollLast()     Removes last; null if empty
+getFirst()     Gets first element
+getLast()      Gets last element
+peek()         Gets first element
+peekFirst()    Gets first element
+peekLast()     Gets last element
+push()         Adds at beginning
+pop()          Removes first element
+contains()     Checks element
+size()         Returns size
+isEmpty()      Checks empty
+clear()        Removes all elements
+iterator()     Traverses forward
+descendingIterator() Traverses backward
+toArray()      Converts into array
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        ArrayDeque<Integer> ad = new ArrayDeque<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 0; i < n; i++) {
+            ad.add(sc.nextInt());
+        }
+        System.out.println(ad);
+        ad.offer(40);
+        System.out.println(ad);
+        ad.addFirst(5);
+        ad.addLast(50);
+        System.out.println(ad);
+        ad.offerFirst(1);
+        ad.offerLast(60);
+        System.out.println(ad);
+        System.out.println(ad.getFirst());
+        System.out.println(ad.getLast());
+        System.out.println(ad.peek());
+        System.out.println(ad.peekFirst());
+        System.out.println(ad.peekLast());
+        System.out.println(ad.contains(20));
+        System.out.println(ad.size());
+        System.out.println(ad.isEmpty());
+        System.out.println(ad.remove());
+        System.out.println(ad.poll());
+        System.out.println(ad.removeFirst());
+        System.out.println(ad.removeLast());
+        System.out.println(ad.pollFirst());
+        System.out.println(ad.pollLast());
+        ad.push(100);
+        System.out.println(ad);
+        System.out.println(ad.pop());
+        Iterator<Integer> it = ad.iterator();
+        while (it.hasNext()) {
+            System.out.print(it.next() + " ");
+        }
+        System.out.println();
+        Iterator<Integer> it2 = ad.descendingIterator();
+        while (it2.hasNext()) {
+            System.out.print(it2.next() + " ");
+        }
+        System.out.println();
+        Object[] arr = ad.toArray();
+        System.out.println(Arrays.toString(arr));
+        ad.clear();
+        System.out.println(ad);
+    }
+}
+
+O/P:
+[10, 20, 30]
+[10, 20, 30, 40]
+[5, 10, 20, 30, 40, 50]
+[1, 5, 10, 20, 30, 40, 50, 60]
+1
+60
+1
+1
+60
+true
+8
+false
+1
+5
+10
+60
+20
+50
+[100, 30, 40]
+100
+30 40
+40 30
+[30, 40]
+[]
+___________________________________________________________________________
 
