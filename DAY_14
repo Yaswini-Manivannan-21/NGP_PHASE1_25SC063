@@ -143,3 +143,25 @@ class Main{
     }
 }
 ____________________________________________________________________
+7. import java.util.*;
+class Main{
+    static int pow(int b,int p){
+        if(p==0)
+        return 1;
+        else
+        return b*pow(b,p-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int b=sc.nextInt();
+        int p=sc.nextInt();
+        System.out.println(pow(b,p));
+    }
+}
+
+OUTPUT:
+2
+4
+16
+____________________________________________________________________
+8. 
