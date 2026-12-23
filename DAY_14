@@ -1,0 +1,145 @@
+1. TAIL RECURSION
+
+import java.util.*;
+class Main{
+    static void display(int n){
+    if(n>0){
+        System.out.print(n+" ");
+        display(n-1);
+    }
+}
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        int n=sc.nextInt();
+        display(n);
+    }
+}
+
+OUTPUT:
+5
+5 4 3 2 1
+_________________________________________________________________
+2. HEAD RECURSION
+
+import java.util.*;
+class Main{
+    static void display(int n){
+    if(n>0){
+        display(n-1);
+        System.out.print(n+" ");
+    }
+}
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        int n=sc.nextInt();
+        display(n);
+    }
+}
+
+OUTPUT:
+5
+1 2 3 4 5
+________________________________________________________________
+3. SUM OF N NATURAL NUMBERS
+
+import java.util.*;
+class Main{
+    static int sum=0;
+    static void display(int n){
+    if(n>0){
+        display(n-1);
+        sum=sum+n;
+    }
+}
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        int n=sc.nextInt();
+        display(n);
+        System.out.print(sum);
+    }
+}
+OUTPUT:
+5
+15
+_________________________________________________________________
+4. FACTORIAL OF A NUMBER
+
+import java.util.*;
+class Main {
+	static int fact(int n) {
+		if(n==0 || n==1) {
+			return 1;
+		} else {
+			return n*fact(n-1);
+		}
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner (System.in);
+		int n=sc.nextInt();
+		int f=fact(n);
+		System.out.print(f);
+	}
+}
+OUTPUT:
+5
+120
+____________________________________________________________________
+5. FIBONACCI SERIES 
+import java.util.*;
+class Main {
+	static int fib(int n) {
+		if(n==0 || n==1) {
+			return n;
+		} else {
+			return fib(n-1)+fib(n-2);
+		}
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner (System.in);
+		int n=sc.nextInt();
+		System.out.print(fib(n));
+	}
+}
+OUTPUT:
+5
+5
+_____________________________________________________________________
+6. PRODUCT OF A DIGITS 
+import java.util.*;
+class Main{
+    static int d,pro=1;
+    static int product(int n){
+        while(n!=0){
+            d=n%10;
+            pro=pro*d;
+            n=n/10;
+        }
+        return pro;
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.print(product(n));
+    }
+}
+OUTPUT:
+123
+3
+______________________________________________________________________
+recursion
+
+import java.util.*;
+class Main{
+    static int product(int n){
+        if(n==0)
+        return 1;
+        int d=product(n/10);
+        return d*(n%10);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.print(product(n));
+    }
+}
+____________________________________________________________________
