@@ -1,1 +1,120 @@
+1. RECURSION - ARRAY - SUM OF NUMBERS
 
+import java.util.*;
+class Main{
+    static int sum(int arr[],int n){
+        if(n==0)
+        return 0;
+        
+        return arr[n-1]+sum(arr,n-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        System.out.println(sum(arr,n));
+    }
+}
+
+OUTPUT:
+5
+12 20 30 40 50
+152
+
+__________________________________________________________________________
+2. MAXIMUM ELEMENT IN A ARRAY USING RECURSION
+
+import java.util.*;
+class Main{
+    static int max(int arr[],int n){
+        if(n==1)
+        return arr[0];
+        int r=max(arr,n-1);
+        if(arr[n-1]>r)
+        return arr[n-1];
+        return r;
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        System.out.println(max(arr,n));
+    }
+}
+
+OUTPUT:
+5
+1 9 4 6 3
+9
+___________________________________________________________________________
+3. REVERSE THE ARRAY
+
+import java.util.*;
+public class Main
+{
+	static int rev(int a[],int s,int e) {
+		if(s>=e)
+			return 0;
+		int temp = a[s];
+		a[s] = a[e];
+		a[e]= temp;
+		return rev(a,s +1,e-1);
+	}
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int a[] = new int[n];
+		for(int i = 0; i<n; i++) {
+			a[i] = sc.nextInt();
+		}
+		int s = 0;
+		int e = n-1;
+		int r =rev(a,s,e);
+		for(int i = 0; i<n; i++) {
+			System.out.print(a[i] + " ");
+		}
+
+	}
+}
+
+OUTPUT:
+5
+1 2 3 4 5
+5 4 3 2 1
+_____________________________________________________________
+4. CONSECUTIVE ZEROES 
+import java.util.*;
+class Main {
+    static int mcz(int arr[],int n,int m,int fm) {
+        if(n==arr.length)
+        return fm;
+        if(arr[n]==0){
+            m++;
+            if(m>fm)
+            fm=m;
+        }
+        else
+        m=0;
+        return mcz(arr,n+1,m,fm);
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+        System.out.print(mcz(arr,0,0,0));
+        sc.close();
+    }
+}
+OUTPUT:
+5
+0 1 0 0 0
+3
+______________________________________________________________________
+5. 
