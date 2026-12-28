@@ -1,0 +1,504 @@
+1. LINKED LIST 
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+
+OUTPUT:
+10 20 30 -1
+10 20 30
+_______________________________________________________________________
+2. SUM OF LINKED LIST ELEMENTS
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void sum(){
+        int sum=0;
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                sum=sum+tail.data;
+                tail=tail.next;
+            }
+            System.out.print(sum);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.sum();
+    }
+    
+}
+OUTPUT:
+10 20 30 -1
+60
+______________________________________________________________________
+3. COUNT THE EVEN AND ODD DIGITS
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void count(){
+        int even=0,odd=0;
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                if(tail.data%2==0)
+                even++;
+                else
+                odd++;
+                tail=tail.next;
+            }
+            System.out.println(even);
+            System.out.println(odd);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.count();
+    }    
+}
+
+OUTPUT:
+54
+62
+87
+-1
+2
+1
+
+______________________________________________________________________________
+4. MAXIMUM VALUE IN LINKED LIST
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void max(){
+        int maximum=Integer.MIN_VALUE;
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                if(tail.data>maximum)
+                maximum=tail.data;
+                tail=tail.next;
+            }
+            System.out.println(maximum);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.max();
+    }
+    
+}
+OUTPUT:
+-9 5 7 -8 -1
+7
+___________________________________________________________________________
+5. MINIMUM VALUE 
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void min(){
+        int minimum=Integer.MAX_VALUE;
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                if(tail.data<minimum)
+                minimum=tail.data;
+                tail=tail.next;
+            }
+            System.out.println(minimum);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.min();
+    } 
+}
+OUTPUT:
+1 2 5 4 9 4 -5 -1
+-5
+____________________________________________________________________________
+6. SEARCHING OF ELEMENT
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void search(int s){
+        int f=0;
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                if(tail.data==s)
+                f=1;
+                tail=tail.next;
+            }
+            if(f==1)
+            System.out.print("found");
+            else
+            System.out.print("not found");
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        int s=sc.nextInt();
+        m.search(s);
+    }    
+}
+OUTPUT:
+
+6565 7 4 2 -1
+5
+not found
+__________________________________________________________________________
+7. DOUBLY LINKED LIST
+
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display(){
+        int f=0;
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+OUTPUT:
+2 6 5 4 9 -1
+2 6 5 4 9 
+__________________________________________________________________________________
+8. REVERSE
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+        this.prev = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            n.prev = tail;
+            tail = n;
+        }
+    }
+    void display(){
+        if(head == null){
+            System.out.print("List is empty");
+            return;
+        }else{
+            Node temp = tail;
+            while(temp != null){
+                System.out.print(temp.data + " ");
+                temp = temp.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i = 0;i<n;i++){
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        m.display();
+    }
+}
+
+OUTPUT:
+3
+1 2 3
+3 2 1 
+________________________________________________________________________________________
+9. OCCURENCE 
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node prev;
+    Node(int d){
+        this.data = d;
+        this.next = null;
+        this.prev = null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head == null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next = n;
+            n.prev = tail;
+            tail = n;
+        }
+    }
+    void occ(int s){
+        int c = 0;
+        if(head == null){
+            System.out.print("List is empty");
+            return;
+        }else{
+            Node tail = head;
+            while(tail != null){
+                if(tail.data == s)
+                c++;
+                tail = tail.next;
+            }
+        }
+        System.out.print(c);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main m = new Main();
+        for(int i = 0;i<n;i++){
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        int s = sc.nextInt();
+        m.occ(s);
+    }
+}
+OUTPUT:
+5
+5
+1 2 4 2 6
+2
+2
+________________________________________________________________________________________
+
+
