@@ -209,5 +209,71 @@ O/P:
 12
 1 12 2 3 4 5 
 _________________________________________________________________________________________
-4. 
+4. DOUBLY LINKED - INSERT AT FIRST
+
+import java.util.*;
+class Node{
+    int data;
+    Node next,prev;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+        this.prev=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head == null){
+            head=n;
+            tail=n;
+        }else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void iap(int p,int d1){
+        Node n=new Node(d1);
+        if(p==1){
+            n.next=head;
+            head.prev=n;
+            head=n;
+            return;
+        }
+    }
+    void display(){
+        if(head==null){
+            System.out.print("Linked list is empty");
+            return;
+        }else{
+            Node tail=head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        int p=sc.nextInt();
+        int d1=sc.nextInt();
+        m.iap(p,d1);
+        m.display();
+    }
+}
+OUTPUT:
+2 3 6 5 4 -1
+1 25
+25 2 3 6 5 4 
+
+________________________________________________________________________________________________________
+5. 
   
