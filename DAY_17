@@ -60,6 +60,10 @@ class Main
         m.display();
     }
 }
+
+OUTPUT:
+1 2 3 -1
+1 2 3
 ________________________________________________________________________________________________
 2. INSERT AT 1ST POSITION IN A SINGLY LINKED LIST
 import java.util.*;
@@ -133,6 +137,10 @@ class Main
         m.display();
     }
 }
+OUTPUT:
+1 2 3 -1
+25 1
+25 1 2 3
 ______________________________________________________________________________________________________________
 3. INSERT AT MIDDLE AND END IN SINGLY LINKED LIST
 import java.util.*;
@@ -218,6 +226,12 @@ class Main
         m.display();
     }
 }
+
+OUTPUT:
+1 2 3 -1
+25 2
+1 25 2 3
+
 ___________________________________________________________________________________________________________________
 
 4. INSERTION(BEGINNING, MIDDLE, END) IN DOUBLY LINKED LIST
@@ -307,6 +321,11 @@ class Main
         ob.display();
     }
 }
+
+OUTPUT:
+1 2 3 -1
+25 2
+1 25 2 3
 ___________________________________________________________________________________________________________
 5. INSERTION(BEGINNING, MIDDLE, END) IN CIRCULAR SINGLY LINKED LIST
 import java.util.*;
@@ -387,6 +406,11 @@ class Main
         ob.display();
     }
 }
+
+OUTPUT:
+1 2 3 -1
+12 2
+1 12 2 3
 ____________________________________________________________________________________________________________
 6. INSERTION(BEGINNING, MIDDLE, END) IN CIRCULAR DOUBLY LINKED LIST
 import java.util.*;
@@ -472,5 +496,10 @@ class Main
         m.display();
     }
 }
+
+OUTPUT:
+1 2 3 -1
+25 2
+1 25 2 3
 __________________________________________________________________________________________________
-7. 
+ 
